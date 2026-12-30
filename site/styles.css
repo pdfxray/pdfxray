@@ -390,6 +390,9 @@ kbd {
 .path-note { display: grid; gap: 10px; max-width: 860px; margin-top: 28px; }
 .path-note > p:first-child { margin: 0; font-size: 15px; color: var(--text-2); }
 .foot-links { display: flex; gap: 18px; }
+.foot-mid { display: grid; gap: 6px; }
+.foot-contact a { color: var(--text-2); text-decoration: underline; text-decoration-color: var(--hair-2); text-underline-offset: 3px; transition: color .2s; }
+.foot-contact a:hover { color: var(--text); }
 
 /* Download for the visitor's system: main.js shows the [data-os-only] blocks of the visitor's
    OS (macOS is the default without JS) and marks their card in "Supported systems". */
